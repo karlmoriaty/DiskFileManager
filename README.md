@@ -1,6 +1,6 @@
 # Disk File Manager
 
-A portable Windows disk and file manager built with C#/.NET 9 and WPF. It surveys
+A portable Windows disk and file manager built with C#/.NET 10 and WPF. It surveys
 drives, finds large and duplicate files, suggests safe cleanups, and performs batch
 file operations — from a single self-contained executable that runs off a USB stick
 with no .NET runtime installed.
