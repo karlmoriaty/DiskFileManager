@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.4.5 (2026-12-05)
+
+### Changed
+- Retarget the application and tests to .NET 10 (`net10.0-windows`).
+- Move the CI and release workflows to the .NET 10 SDK.
+
 ## v2.4.4 (2026-11-22)
 
 ### Added
